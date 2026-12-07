@@ -1,0 +1,28 @@
+{
+  "name": "@leozhang325/deepseek-harness-desktop",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Desktop integration plugin for AGH community.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.mjs",
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ],
+        "name": "agh-desktop",
+        "title": "AGH Desktop"
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
